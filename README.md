@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong>IT Spesialist · IT Support · Network Engineer · Cyber Security Enthusiast</strong>
+  <strong>IT Spesialist · IT Support · Network Engineer · IoT & Cyber Security Enthusiast</strong>
 </p>
 
 <p align="center">
