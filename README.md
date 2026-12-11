@@ -58,9 +58,9 @@ I specialize in **IT Support, Network Engineering, Network Security, and Cyber S
 I enjoy troubleshooting technical issues, building hands-on lab environments, configuring enterprise networks, and sharing tech guides with the community.
 
 ### 🌐 Personal Sites & Writing
-- 🌐 **Portfolio**: [veendysuseno.my.id](https://veendysuseno.my.id) 
-- 🌐 **Services**: [veenbotronik.my.id](https://veenbotronik.my.id) | [veenbotronik.biz.id](https://veenbotronik.biz.id) | [veenbotronik.web.id](https://veenbotronik.web.id)
+- 🌐 **Portfolio**: [veendysuseno.my.id](https://veendysuseno.my.id)
 - 📄 **Resume / Interactive CV**: [veendysuseno.biz.id](https://veendysuseno.biz.id) | [veendysuseno.web.id](https://veendysuseno.web.id)
+- 🌐 **Services**: [veenbotronik.my.id](https://veenbotronik.my.id) | [veenbotronik.biz.id](https://veenbotronik.biz.id) | [veenbotronik.web.id](https://veenbotronik.web.id)
 - ✍️ **Tech Blog**: [VeendyTech (veendytech.my.id)](https://veendytech.my.id) — Documentation, networking guides, & IT support tutorials in Indonesian.
 - 📧 **Email**: [veendysuseno@gmail.com](mailto:veendysuseno@gmail.com)
 
