@@ -52,9 +52,7 @@
 ## 👨‍💻 About Me
 
 I am a reliable and adaptable **IT Specialist & Network Engineer** with a Bachelor's degree in **Computer Systems**. 
-
 I specialize in **IT Support, Network Engineering, Network Security, and Cyber Security**, while actively expanding my skills into **Data Science, Machine Learning, and Embedded Systems (IoT)**. 
-
 I enjoy troubleshooting technical issues, building hands-on lab environments, configuring enterprise networks, and sharing tech guides with the community.
 
 ### 🌐 Personal Sites & Writing
