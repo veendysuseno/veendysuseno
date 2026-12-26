@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <strong>IT Network Engineer · Cyber Security Enthusiast</strong>
+  <strong>IT Network Engineer · IoT and Cyber Security Enthusiast</strong>
 </p>
 
 <p align="center">
