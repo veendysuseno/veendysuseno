@@ -52,137 +52,137 @@
 
 ## 👨‍💻 About Me
 
-I am an IT Specialist and Network Engineer with a Bachelor's degree in Computer Systems.
+I am a reliable and adaptable **IT Specialist & Network Engineer** with a Bachelor's degree in **Computer Systems**. 
+I specialize in **IT Support, Network Engineering, Network Security, and Cyber Security**, while actively expanding my skills into **Data Science, Machine Learning, and Embedded Systems (IoT)**. 
+I enjoy troubleshooting technical issues, building hands-on lab environments, configuring enterprise networks, and sharing tech guides with the community.
 
-My technical interests and focus areas include:
-
-- 🌐 **Network Engineering:** Enterprise networking, routing, switching, and infrastructure.
-- 🔐 **Cyber Security:** Network security, vulnerability assessment, and security monitoring.
-- 🖥️ **IT Infrastructure:** Windows Server, Linux, virtualization, and system administration.
-- ⚙️ **Programming:** Rust, Python, Go, C++, and JavaScript.
-- 🤖 **IoT & Embedded Systems:** ESP32, ESP8266, Arduino, and automation.
-- 📊 **Data Science:** Machine learning, computer vision, and data analysis.
-
-I enjoy solving technical problems, building practical laboratory environments, exploring security technologies, and developing projects that combine networking, programming, and infrastructure.
-
-### 🌐 Websites & Professional Presence
-
-- 🌐 Portfolio: [https://veendysuseno.my.id](https://veendysuseno.my.id)
-- 📄 Resume / CV: [https://veendysuseno.biz.id](https://veendysuseno.biz.id)
-- ✍️ Tech Blog: [https://veendytech.my.id](https://veendytech.my.id)
-- 🛠️ Services: [https://veenbotronik.my.id](https://veenbotronik.my.id)
-- 📧 Email: [veendysuseno@gmail.com](mailto\:veendysuseno@gmail.com)
+### 🌐 Personal Sites & Writing
+- 🌐 **Portfolio**: [veendysuseno.my.id](https://veendysuseno.my.id)
+- 📄 **Resume / Interactive CV**: [veendysuseno.biz.id](https://veendysuseno.biz.id) | [veendysuseno.web.id](https://veendysuseno.web.id)
+- 🌐 **Services**: [veenbotronik.my.id](https://veenbotronik.my.id) | [veenbotronik.biz.id](https://veenbotronik.biz.id) | [veenbotronik.web.id](https://veenbotronik.web.id)
+- ✍️ **Tech Blog**: [VeendyTech (veendytech.my.id)](https://veendytech.my.id) — Documentation, networking guides, & IT support tutorials in Indonesian.
+- 📧 **Email**: [veendysuseno@gmail.com](mailto:veendysuseno@gmail.com)
 
 ---
 
-## 🚀 Featured Projects
+## 👀 GitHub Profile Overview
 
-### 🔍 Rust Network Scanner
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=veendysuseno&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+  <a href="https://github.com/veendysuseno?tab=followers">
+    <img src="https://img.shields.io/github/followers/veendysuseno?label=Followers&style=for-the-badge&logo=github&color=181717" alt="GitHub followers" />
+  </a>
+  <a href="https://github.com/veendysuseno?tab=following">
+    <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fveendysuseno&query=%24.following&label=Following&style=for-the-badge&logo=github&color=8957e5" alt="GitHub following" />
+  </a>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fveendysuseno&query=%24.public_repos&label=Public%20Repos&style=for-the-badge&logo=github&color=238636" alt="Public repositories" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fveendysuseno&query=%24.public_gists&label=Public%20Gists&style=for-the-badge&logo=github&color=0969da" alt="Public gists" />
+  <img src="https://img.shields.io/github/stars/veendysuseno?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&label=Stars&logo=github&color=yellow" alt="GitHub stars" />
+</p>
 
-A network scanning project developed with Rust, focusing on network discovery, scanning functionality, and practical cybersecurity learning.
+---
 
-**Technology:** Rust, Network Programming, TCP/IP.
+## 📊 GitHub Stats
 
-### 🛡️ Network Security & Infrastructure Labs
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=veendysuseno&show_icons=true&theme=tokyonight&hide_border=true" alt="Veendy's GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=veendysuseno&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="48%" />
+</p>
 
-Hands-on enterprise network simulations and infrastructure experiments.
+---
 
-**Technology:** Cisco, MikroTik, Fortinet, VLAN, OSPF, BGP, IPsec VPN, Firewall.
+## 🚀 Highlighted Projects
 
-### 🤖 Embedded Systems & IoT
-
-Microcontroller-based automation and sensor monitoring solutions.
-
-**Technology:** ESP32, ESP8266, Arduino, MQTT, Blynk.
-
-### 🧠 Computer Vision & Machine Learning
-
-Student attendance and facial expression detection experiments.
-
-**Technology:** Python, OpenCV, TensorFlow, Keras.
-
-### 📖 VeendyTech Knowledge Base
-
-An Indonesian-language technical documentation platform covering computer hardware, networking, troubleshooting, and IT knowledge.
-
-**Website:** [https://veendytech.my.id](https://veendytech.my.id)
+- 🧠 **Student Attendance & Facial Expression Detection** — Real-time emotion detection and student attendance system built using Python, OpenCV, TensorFlow, and Keras.
+- ⚡ **Embedded Systems & IoT Engineering** — Custom microcontroller automation (ESP32/ESP8266/Arduino) and sensor monitoring platforms integrated with MQTT & Blynk.
+- 🖥️ **Virtual Network Topology & Security Labs** — Multi-vendor enterprise network simulations (Cisco, MikroTik, Fortinet) incorporating VLANs, OSPF, BGP, IPsec VPN, and Firewall policies.
+- 📖 **VeendyTech Knowledge Base** — Comprehensive IT documentation hub focusing on system administration, network troubleshooting, and security fundamentals.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### 🌐 Networking & Infrastructure
+### 🖥️ Systems & Infrastructure
+<p>
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=flat&logo=windows&logoColor=white" alt="Windows">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white" alt="Kali Linux">
+  <img src="https://img.shields.io/badge/Windows_Server-0078D4?style=flat&logo=windows&logoColor=white" alt="Windows Server">
+  <img src="https://img.shields.io/badge/Active_Directory-0078D4?style=flat&logo=microsoft&logoColor=white" alt="Active Directory">
+  <img src="https://img.shields.io/badge/VMware-607078?style=flat&logo=vmware&logoColor=white" alt="VMware">
+</p>
 
-\<p> \<img src="[https://img.shields.io/badge/TCP%2FIP-00599C?style=flat-square](https://img.shields.io/badge/TCP%2FIP-00599C?style=flat-square)" /> \<img src="[https://img.shields.io/badge/IPv4%2FIPv6-00599C?style=flat-square](https://img.shields.io/badge/IPv4%2FIPv6-00599C?style=flat-square)" /> \<img src="[https://img.shields.io/badge/VLAN-0078D4?style=flat-square](https://img.shields.io/badge/VLAN-0078D4?style=flat-square)" /> \<img src="[https://img.shields.io/badge/OSPF-CC0000?style=flat-square](https://img.shields.io/badge/OSPF-CC0000?style=flat-square)" /> \<img src="[https://img.shields.io/badge/BGP-005571?style=flat-square](https://img.shields.io/badge/BGP-005571?style=flat-square)" /> \<img src="[https://img.shields.io/badge/STP-0078D4?style=flat-square](https://img.shields.io/badge/STP-0078D4?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Firewall-DD0031?style=flat-square](https://img.shields.io/badge/Firewall-DD0031?style=flat-square)" /> \<img src="[https://img.shields.io/badge/IPsec_VPN-1F6FEB?style=flat-square](https://img.shields.io/badge/IPsec_VPN-1F6FEB?style=flat-square)" /> \<img src="[https://img.shields.io/badge/WireGuard-88171A?style=flat-square](https://img.shields.io/badge/WireGuard-88171A?style=flat-square)" /> \</p>
+### 🌐 Networking & Routing/Switching
+<p>
+  <img src="https://img.shields.io/badge/IPv4%2FIPv6-00599C?style=flat" alt="IPv4/IPv6">
+  <img src="https://img.shields.io/badge/VLAN-0078D4?style=flat&logo=cisco&logoColor=white" alt="VLAN">
+  <img src="https://img.shields.io/badge/Inter--VLAN_Routing-1F6FEB?style=flat" alt="Inter-VLAN Routing">
+  <img src="https://img.shields.io/badge/OSPF-CC0000?style=flat" alt="OSPF">
+  <img src="https://img.shields.io/badge/BGP-005571?style=flat" alt="BGP">
+  <img src="https://img.shields.io/badge/STP-0078D4?style=flat" alt="STP">
+  <img src="https://img.shields.io/badge/EtherChannel-1F6FEB?style=flat" alt="EtherChannel">
+  <img src="https://img.shields.io/badge/HSRP%2FVRRP-FF6F00?style=flat" alt="HSRP/VRRP">
+</p>
 
-### 🖥️ Operating Systems & Virtualization
-
-\<p>
-\<img src="[https://img.shields.io/badge/Windows-0078D4?style=flat-square&logo=windows&logoColor=white](https://img.shields.io/badge/Windows-0078D4?style=flat-square\&logo=windows\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=flat-square\&logo=linux\&logoColor=black)" />
-\<img src="[https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square\&logo=kalilinux\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square](https://img.shields.io/badge/Windows_Server-0078D4?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square](https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white](https://img.shields.io/badge/VMware-607078?style=flat-square\&logo=vmware\&logoColor=white)" />
-\</p>
-
-### 🔐 Cyber Security
-
-\<p>
-\<img src="[https://img.shields.io/badge/Nmap-4682B4?style=flat-square](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square\&logo=wireshark\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/Metasploit-2596BE?style=flat-square](https://img.shields.io/badge/Metasploit-2596BE?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/Network_Security-6F42C1?style=flat-square](https://img.shields.io/badge/Network_Security-6F42C1?style=flat-square)" />
-\</p>
+### 🔒 Firewall, VPN & Security
+<p>
+  <img src="https://img.shields.io/badge/Firewall-DD0031?style=flat" alt="Firewall">
+  <img src="https://img.shields.io/badge/IPsec_VPN-1F6FEB?style=flat" alt="IPsec VPN">
+  <img src="https://img.shields.io/badge/SSL%2FTLS-326CE5?style=flat" alt="SSL/TLS">
+  <img src="https://img.shields.io/badge/WireGuard-88171A?style=flat" alt="WireGuard">
+  <img src="https://img.shields.io/badge/Network_Segmentation-6F42C1?style=flat" alt="Network Segmentation">
+</p>
 
 ### 🏢 Network Vendors
+<p>
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=flat&logo=cisco&logoColor=white" alt="Cisco">
+  <img src="https://img.shields.io/badge/MikroTik-293239?style=flat&logo=mikrotik&logoColor=white" alt="MikroTik">
+  <img src="https://img.shields.io/badge/Fortinet-EE3124?style=flat&logo=fortinet&logoColor=white" alt="Fortinet">
+  <img src="https://img.shields.io/badge/Huawei-FF0000?style=flat&logo=huawei&logoColor=white" alt="Huawei">
+  <img src="https://img.shields.io/badge/Juniper-0096D6?style=flat" alt="Juniper">
+  <img src="https://img.shields.io/badge/HPE_Aruba-01A982?style=flat" alt="HPE Aruba">
+  <img src="https://img.shields.io/badge/Ubiquiti-0559C9?style=flat&logo=ubiquiti&logoColor=white" alt="Ubiquiti">
+</p>
 
-\<p>
-\<img src="[https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square\&logo=cisco\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/MikroTik-293239?style=flat-square&logo=mikrotik&logoColor=white](https://img.shields.io/badge/MikroTik-293239?style=flat-square\&logo=mikrotik\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Fortinet-EE3124?style=flat-square&logo=fortinet&logoColor=white](https://img.shields.io/badge/Fortinet-EE3124?style=flat-square\&logo=fortinet\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Huawei-FF0000?style=flat-square&logo=huawei&logoColor=white](https://img.shields.io/badge/Huawei-FF0000?style=flat-square\&logo=huawei\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Juniper-0096D6?style=flat-square](https://img.shields.io/badge/Juniper-0096D6?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/HPE_Aruba-01A982?style=flat-square](https://img.shields.io/badge/HPE_Aruba-01A982?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/Ubiquiti-0559C9?style=flat-square](https://img.shields.io/badge/Ubiquiti-0559C9?style=flat-square)" />
-\</p>
-
-### 💻 Programming & Development
-
-\<p>
-\<img src="[https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white](https://img.shields.io/badge/Rust-000000?style=flat-square\&logo=rust\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white](https://img.shields.io/badge/Go-00ADD8?style=flat-square\&logo=go\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" />
-\<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square](https://img.shields.io/badge/SQL-4479A1?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=flat-square\&logo=php\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=flat-square\&logo=html5\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=flat-square\&logo=css3\&logoColor=white)" />
-\</p>
+### 🛡️ Cyber Security Tools
+<p>
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat" alt="Nmap">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white" alt="Wireshark">
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat&logo=burpsuite&logoColor=white" alt="Burp Suite">
+  <img src="https://img.shields.io/badge/Metasploit-2596BE?style=flat" alt="Metasploit">
+</p>
 
 ### 🤖 IoT & Embedded Systems
+<p>
+  <img src="https://img.shields.io/badge/Arduino-00878F?style=flat&logo=arduino&logoColor=white" alt="Arduino">
+  <img src="https://img.shields.io/badge/ESP8266-E7352C?style=flat" alt="ESP8266">
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat" alt="ESP32">
+  <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat&logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
+  <img src="https://img.shields.io/badge/MQTT-660066?style=flat&logo=mqtt&logoColor=white" alt="MQTT">
+  <img src="https://img.shields.io/badge/Blynk-23C48E?style=flat" alt="Blynk">
+</p>
 
-\<p>
-\<img src="[https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white](https://img.shields.io/badge/Arduino-00878F?style=flat-square\&logo=arduino\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/ESP8266-E7352C?style=flat-square](https://img.shields.io/badge/ESP8266-E7352C?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/ESP32-E7352C?style=flat-square](https://img.shields.io/badge/ESP32-E7352C?style=flat-square)" />
-\<img src="[https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square\&logo=raspberrypi\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white](https://img.shields.io/badge/MQTT-660066?style=flat-square\&logo=mqtt\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Blynk-23C48E?style=flat-square](https://img.shields.io/badge/Blynk-23C48E?style=flat-square)" />
-\</p>
+### 💻 Programming & Development
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white" alt="Go">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat" alt="SQL">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3">
+</p>
 
 ### 📊 Data Science & Machine Learning
-
-\<p>
-\<img src="[https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square\&logo=opencv\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square\&logo=tensorflow\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white](https://img.shields.io/badge/Keras-D00000?style=flat-square\&logo=keras\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" alt="OpenCV">
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white" alt="TensorFlow">
+  <img src="https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white" alt="Keras">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
+</p>
 
 ---
 
@@ -194,52 +194,31 @@ An Indonesian-language technical documentation platform covering computer hardwa
 
 ---
 
-## 📊 GitHub Statistics
+## 🐍 GitHub Contribution Snake
 
-\<p align="center"> \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=veendysuseno&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=veendysuseno\&show_icons=true\&theme=tokyonight\&hide_border=true)" /> \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=veendysuseno&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=veendysuseno\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
-
-\<p align="center"> \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=veendysuseno&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=veendysuseno\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
-
----
-
-## 🐍 Contribution Activity
-
-\<p align="center">
-\<img src="[https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake" />
-\</p>
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg"
+    alt="Snake animation"
+  />
+</div>
 
 ---
 
-## 📬 Let's Connect
+## 📬 Get in Touch
 
-I am open to professional opportunities, collaborations, and technical projects in:
-
-- Network Engineering
-- IT Infrastructure & System Administration
-- Network Security & Cyber Security
-- IT Support & Technical Engineering
-
-\<p align="center">
-\<a href="[https://www.linkedin.com/in/veendysuseno/](https://www.linkedin.com/in/veendysuseno/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
-\<a href="[https://github.com/veendysuseno](https://github.com/veendysuseno)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
-\<a href="[https://veendysuseno.my.id](https://veendysuseno.my.id)">
-\<img src="[https://img.shields.io/badge/Portfolio-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-0078D4?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-\</a>
-\<a href="mailto\:veendysuseno\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
-\</p>
+- 💼 **Open for**: **Full-time** / Freelance / Contract in **Network Engineering & IT Support**
+- 📧 **Email**: [veendysuseno@gmail.com](mailto:veendysuseno@gmail.com)
+- 🌐 **Portfolio**: [veendysuseno.my.id](https://veendysuseno.my.id)
 
 ---
 
-\<p align="center">
-\<strong>Building, Learning, Securing, and Innovating.\</strong>
-\<br/>
-Thanks for visiting my GitHub profile!
-\<br/>\<br/>
-\<sub>© 2027 Veendy Suseno. All rights reserved.\</sub>
-\</p>
+<p align="center">
+  <strong>Thanks for visiting my profile!</strong>
+  <br>
+  Feel free to explore my repositories, check out <a href="https://veendytech.my.id">VeendyTech</a>, or visit my <a href="https://veendysuseno.my.id">Portfolio</a>.
+</p>
+
+<p align="center">
+  <sub>© 2020 Veendy Suseno</sub>
+</p>
