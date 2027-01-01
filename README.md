@@ -1,12 +1,52 @@
-# 👋 Hi, I'm Veendy Suseno
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=750&lines=IT+%26+Network+Engineer;Cyber+Security+Enthusiast;Network+Security+%26+Infrastructure;Rust+%7C+Python+%7C+Networking;Building+Practical+IT+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=26\&duration=3000\&pause=800\&color=00F7FF\&center=true\&vCenter=true\&width=750\&lines=IT+%26+Network+Engineer;Cyber+Security+Enthusiast;Network+Security+%26+Infrastructure;Rust+%7C+Python+%7C+Networking;Building+Practical+IT+Solutions)" alt="Typing SVG" /> \</p>
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Veendy+Suseno"
+    alt="Hi, I'm Veendy"
+  />
+</p>
 
-\<p align="center">   \<strong>IT Specialist | Network Engineer | Cyber Security Enthusiast\</strong> \</p>
+<p align="center">
+  <strong>IT Network Engineer · IoT and Cyber Security Enthusiast</strong>
+</p>
 
-\<p align="center">   \<a href="[https://veendysuseno.my.id](https://veendysuseno.my.id)">Portfolio\</a> •   \<a href="[https://veendytech.my.id](https://veendytech.my.id)">Tech Blog\</a> •   \<a href="[https://www.linkedin.com/in/veendysuseno/](https://www.linkedin.com/in/veendysuseno/)">LinkedIn\</a> •   \<a href="mailto\:veendysuseno\@gmail.com">Email\</a> \</p>
+<p align="center">
+  <a href="https://github.com/sponsors/veendysuseno">
+    <img
+      src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white"
+      alt="Sponsor veendysuseno"
+    />
+  </a>
+</p>
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=veendysuseno&label=Profile%20Views&color=0e75b6&style=flat-square](https://komarev.com/ghpvc/?username=veendysuseno\&label=Profile%20Views\&color=0e75b6\&style=flat-square)" alt="Profile Views" />   \<img src="[https://img.shields.io/github/followers/veendysuseno?label=Followers&style=flat-square&logo=github](https://img.shields.io/github/followers/veendysuseno?label=Followers\&style=flat-square\&logo=github)" alt="Followers" /> \</p>
+<!-- Link Websites & Portfolio -->
+<p align="center">
+  <a href="https://veendysuseno.my.id">
+    <img src="https://img.shields.io/badge/Portfolio-🌐_veendysuseno.my.id-0078D4?style=for-the-badge" alt="Portfolio">
+  </a>
+  <a href="https://veendytech.my.id">
+    <img src="https://img.shields.io/badge/Tech_Blog-✍️_veendytech.my.id-FF6F00?style=for-the-badge" alt="VeendyTech Blog">
+  </a>
+</p>
+
+<!-- Social Links -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/veendysuseno/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://veendysuseno.medium.com/">
+    <img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium">
+  </a>
+  <a href="https://instagram.com/veendysuseno">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+  <a href="https://www.threads.net/@veendysuseno">
+    <img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads">
+  </a>
+  <a href="https://www.youtube.com/@veendysuseno">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+  </a>
+</p>
 
 ---
 
